@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-11-30T03:49:56",
+ "fetched_at": "2026-11-30T22:47:20",
  "today": "2026-11-30",
  "mode": "assembled",
  "cities_ok": 53,
  "cities_failed": [],
- "pollen_rows": 11428,
- "weather_rows": 4982,
+ "pollen_rows": 11435,
+ "weather_rows": 4989,
  "cities": [
   {
    "en": "baoding",
