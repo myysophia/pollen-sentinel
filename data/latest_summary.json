@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-02T17:55:33",
- "today": "2026-12-02",
+ "fetched_at": "2026-12-03T11:51:15",
+ "today": "2026-12-03",
  "mode": "assembled",
  "cities_ok": 53,
  "cities_failed": [],
- "pollen_rows": 11646,
- "weather_rows": 5094,
+ "pollen_rows": 11747,
+ "weather_rows": 5141,
  "cities": [
   {
    "en": "baoding",
@@ -95,7 +95,7 @@
    "latest_date": "2026-10-30",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 8
+   "real_days": 7
   },
   {
    "en": "chifeng",
@@ -112,10 +112,10 @@
    "name": "重庆",
    "prov": "重庆",
    "ok": true,
-   "latest_date": "2026-11-30",
+   "latest_date": "2026-12-02",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 33
+   "real_days": 34
   },
   {
    "en": "dalian",
@@ -142,7 +142,7 @@
    "name": "福州",
    "prov": "福建",
    "ok": true,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-02",
    "latest_level": "很低",
    "latest_code": 1,
    "real_days": 31
@@ -152,7 +152,7 @@
    "name": "广州",
    "prov": "广东",
    "ok": true,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-02",
    "latest_level": "很低",
    "latest_code": 1,
    "real_days": 34
@@ -242,10 +242,10 @@
    "name": "昆明",
    "prov": "云南",
    "ok": true,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-02",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 33
+   "real_days": 34
   },
   {
    "en": "lanzhou",
@@ -262,10 +262,10 @@
    "name": "拉萨",
    "prov": "西藏",
    "ok": true,
-   "latest_date": "2026-12-01",
+   "latest_date": "2026-12-03",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 30
+   "real_days": 29
   },
   {
    "en": "liaocheng",
@@ -302,10 +302,10 @@
    "name": "南充",
    "prov": "四川",
    "ok": true,
-   "latest_date": "2026-10-23",
-   "latest_level": "很低",
-   "latest_code": 1,
-   "real_days": 1
+   "latest_date": null,
+   "latest_level": null,
+   "latest_code": null,
+   "real_days": 0
   },
   {
    "en": "nanning",
@@ -355,7 +355,7 @@
    "latest_date": "2026-10-24",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 2
+   "real_days": 1
   },
   {
    "en": "taiyuan",
@@ -512,10 +512,10 @@
    "name": "张家口",
    "prov": "河北",
    "ok": true,
-   "latest_date": "2026-10-23",
-   "latest_level": "很低",
-   "latest_code": 1,
-   "real_days": 1
+   "latest_date": null,
+   "latest_level": null,
+   "latest_code": null,
+   "real_days": 0
   },
   {
    "en": "zhengzhou",
