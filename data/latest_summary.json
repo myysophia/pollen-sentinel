@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-03T11:51:15",
+ "fetched_at": "2026-12-03T21:53:59",
  "today": "2026-12-03",
  "mode": "assembled",
  "cities_ok": 53,
  "cities_failed": [],
- "pollen_rows": 11747,
- "weather_rows": 5141,
+ "pollen_rows": 11754,
+ "weather_rows": 5148,
  "cities": [
   {
    "en": "baoding",
@@ -112,7 +112,7 @@
    "name": "重庆",
    "prov": "重庆",
    "ok": true,
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "latest_level": "很低",
    "latest_code": 1,
    "real_days": 34
