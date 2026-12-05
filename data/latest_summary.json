@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-05T03:56:05",
+ "fetched_at": "2026-12-05T18:17:05",
  "today": "2026-12-05",
  "mode": "assembled",
  "cities_ok": 53,
  "cities_failed": [],
- "pollen_rows": 11958,
- "weather_rows": 5247,
+ "pollen_rows": 11965,
+ "weather_rows": 5254,
  "cities": [
   {
    "en": "baoding",
@@ -152,7 +152,7 @@
    "name": "广州",
    "prov": "广东",
    "ok": true,
-   "latest_date": "2026-12-04",
+   "latest_date": "2026-12-05",
    "latest_level": "很低",
    "latest_code": 1,
    "real_days": 34
