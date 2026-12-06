@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-05T18:17:05",
- "today": "2026-12-05",
+ "fetched_at": "2026-12-06T03:35:50",
+ "today": "2026-12-06",
  "mode": "assembled",
  "cities_ok": 53,
  "cities_failed": [],
- "pollen_rows": 11965,
- "weather_rows": 5254,
+ "pollen_rows": 12064,
+ "weather_rows": 5300,
  "cities": [
   {
    "en": "baoding",
@@ -95,7 +95,7 @@
    "latest_date": "2026-10-30",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 5
+   "real_days": 4
   },
   {
    "en": "chifeng",
@@ -112,7 +112,7 @@
    "name": "重庆",
    "prov": "重庆",
    "ok": true,
-   "latest_date": "2026-12-04",
+   "latest_date": "2026-12-05",
    "latest_level": "很低",
    "latest_code": 1,
    "real_days": 35
@@ -245,7 +245,7 @@
    "latest_date": "2026-12-04",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 35
+   "real_days": 33
   },
   {
    "en": "lanzhou",
@@ -265,7 +265,7 @@
    "latest_date": "2026-12-03",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 27
+   "real_days": 26
   },
   {
    "en": "liaocheng",
