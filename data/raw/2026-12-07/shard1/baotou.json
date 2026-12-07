@@ -1,0 +1,470 @@
+{
+ "city": {
+  "code": "101080201",
+  "en": "baotou",
+  "name": "包头",
+  "prov": "内蒙古",
+  "lat": 40.657,
+  "lon": 109.84
+ },
+ "fetched_at": "2026-12-07T03:51:25",
+ "pollen": [
+  {
+   "date": "2026-10-28",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-10-28T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-10-29",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-10-29T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-10-30",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-10-30T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-10-31",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-10-31T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-01",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-01T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-02",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-02T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-03",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-03T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-04",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-04T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-05",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-05T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-06",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-06T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-07",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-07T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-08",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-08T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-09",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-09T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-10",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-10T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-11",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-11T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-12",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-12T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-13",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-13T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-14",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-14T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-15",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-15T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-16",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-16T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-17",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-17T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-18",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-18T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-19",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-19T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-20",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-20T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-21",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-21T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-22",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-22T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-23",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-23T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-24",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-24T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-25",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-25T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-26",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-26T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-27",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-27T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-28",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-28T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-29",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-29T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-11-30",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-11-30T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-12-01",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-12-01T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-12-02",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-12-02T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-12-03",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-12-03T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-12-04",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-12-04T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-12-05",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-12-05T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-12-06",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-12-06T23:30:00",
+   "kind": "observed"
+  },
+  {
+   "date": "2026-12-07",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": "2026-12-06T23:30:00",
+   "kind": "forecast"
+  },
+  {
+   "date": "2026-12-08",
+   "level_code": -1,
+   "level": "暂无",
+   "color": "#C4A39F",
+   "msg": "",
+   "created_at": null,
+   "kind": "forecast"
+  }
+ ],
+ "weather_forecast": [
+  {
+   "date": "2026-12-07",
+   "code": 3,
+   "weather": "阴",
+   "is_rain": false,
+   "tmax": -1.1,
+   "tmin": -8.5,
+   "prcp_mm": 0.0,
+   "wind_kmh": 19.7,
+   "rhum_pct": 54
+  },
+  {
+   "date": "2026-12-08",
+   "code": 3,
+   "weather": "阴",
+   "is_rain": false,
+   "tmax": -2.9,
+   "tmin": -10.0,
+   "prcp_mm": 0.0,
+   "wind_kmh": 7.3,
+   "rhum_pct": 60
+  },
+  {
+   "date": "2026-12-09",
+   "code": 73,
+   "weather": "中雪",
+   "is_rain": true,
+   "tmax": -2.6,
+   "tmin": -9.1,
+   "prcp_mm": 0.9,
+   "wind_kmh": 9.7,
+   "rhum_pct": 54
+  },
+  {
+   "date": "2026-12-10",
+   "code": 71,
+   "weather": "小雪",
+   "is_rain": true,
+   "tmax": -5.3,
+   "tmin": -12.2,
+   "prcp_mm": 0.3,
+   "wind_kmh": 19.8,
+   "rhum_pct": 63
+  },
+  {
+   "date": "2026-12-11",
+   "code": 1,
+   "weather": "基本晴朗",
+   "is_rain": false,
+   "tmax": -6.1,
+   "tmin": -14.8,
+   "prcp_mm": 0.0,
+   "wind_kmh": 8.9,
+   "rhum_pct": 67
+  },
+  {
+   "date": "2026-12-12",
+   "code": 0,
+   "weather": "晴",
+   "is_rain": false,
+   "tmax": -2.3,
+   "tmin": -13.7,
+   "prcp_mm": 0.0,
+   "wind_kmh": 11.5,
+   "rhum_pct": 52
+  },
+  {
+   "date": "2026-12-13",
+   "code": 0,
+   "weather": "晴",
+   "is_rain": false,
+   "tmax": -6.1,
+   "tmin": -16.3,
+   "prcp_mm": 0.0,
+   "wind_kmh": 11.4,
+   "rhum_pct": 53
+  }
+ ]
+}
