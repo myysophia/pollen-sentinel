@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-08T07:56:35",
+ "fetched_at": "2026-12-08T21:29:24",
  "today": "2026-12-08",
  "mode": "assembled",
  "cities_ok": 53,
  "cities_failed": [],
- "pollen_rows": 12276,
- "weather_rows": 5406,
+ "pollen_rows": 12283,
+ "weather_rows": 5413,
  "cities": [
   {
    "en": "baoding",
@@ -115,7 +115,7 @@
    "latest_date": "2026-12-07",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 34
+   "real_days": 33
   },
   {
    "en": "dalian",
