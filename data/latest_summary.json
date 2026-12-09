@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-08T21:29:24",
- "today": "2026-12-08",
+ "fetched_at": "2026-12-09T07:16:17",
+ "today": "2026-12-09",
  "mode": "assembled",
  "cities_ok": 53,
  "cities_failed": [],
- "pollen_rows": 12283,
- "weather_rows": 5413,
+ "pollen_rows": 12382,
+ "weather_rows": 5459,
  "cities": [
   {
    "en": "baoding",
@@ -95,7 +95,7 @@
    "latest_date": "2026-10-30",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 2
+   "real_days": 1
   },
   {
    "en": "chifeng",
@@ -115,7 +115,7 @@
    "latest_date": "2026-12-07",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 33
+   "real_days": 32
   },
   {
    "en": "dalian",
@@ -142,10 +142,10 @@
    "name": "福州",
    "prov": "福建",
    "ok": true,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 30
+   "real_days": 31
   },
   {
    "en": "guangzhou",
@@ -155,7 +155,7 @@
    "latest_date": "2026-12-07",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 34
+   "real_days": 32
   },
   {
    "en": "guiyang",
@@ -242,7 +242,7 @@
    "name": "昆明",
    "prov": "云南",
    "ok": true,
-   "latest_date": "2026-12-07",
+   "latest_date": "2026-12-08",
    "latest_level": "低",
    "latest_code": 2,
    "real_days": 35
@@ -265,7 +265,7 @@
    "latest_date": "2026-12-03",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 24
+   "real_days": 23
   },
   {
    "en": "liaocheng",
