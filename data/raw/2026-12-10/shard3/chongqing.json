@@ -7,7 +7,7 @@
   "lat": 29.563,
   "lon": 106.551
  },
- "fetched_at": "2026-12-10T00:14:54",
+ "fetched_at": "2026-12-10T10:54:26",
  "pollen": [
   {
    "date": "2026-10-31",
@@ -391,68 +391,68 @@
  "weather_forecast": [
   {
    "date": "2026-12-10",
-   "code": 53,
-   "weather": "毛毛雨",
-   "is_rain": true,
-   "tmax": 12.4,
-   "tmin": 9.4,
-   "prcp_mm": 0.6,
-   "wind_kmh": 5.1,
-   "rhum_pct": 82
-  },
-  {
-   "date": "2026-12-11",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 14.7,
-   "tmin": 10.4,
+   "tmax": 11.3,
+   "tmin": 9.4,
    "prcp_mm": 0.0,
-   "wind_kmh": 8.0,
-   "rhum_pct": 74
+   "wind_kmh": 3.4,
+   "rhum_pct": 85
+  },
+  {
+   "date": "2026-12-11",
+   "code": 51,
+   "weather": "小毛毛雨",
+   "is_rain": true,
+   "tmax": 15.1,
+   "tmin": 9.9,
+   "prcp_mm": 0.2,
+   "wind_kmh": 10.2,
+   "rhum_pct": 77
   },
   {
    "date": "2026-12-12",
    "code": 53,
    "weather": "毛毛雨",
    "is_rain": true,
-   "tmax": 12.1,
-   "tmin": 10.3,
-   "prcp_mm": 3.1,
+   "tmax": 12.0,
+   "tmin": 10.4,
+   "prcp_mm": 5.2,
    "wind_kmh": 8.7,
-   "rhum_pct": 88
+   "rhum_pct": 89
   },
   {
    "date": "2026-12-13",
-   "code": 51,
-   "weather": "小毛毛雨",
+   "code": 53,
+   "weather": "毛毛雨",
    "is_rain": true,
-   "tmax": 10.9,
-   "tmin": 9.7,
-   "prcp_mm": 3.1,
-   "wind_kmh": 8.4,
-   "rhum_pct": 94
+   "tmax": 10.5,
+   "tmin": 9.6,
+   "prcp_mm": 2.9,
+   "wind_kmh": 7.0,
+   "rhum_pct": 93
   },
   {
    "date": "2026-12-14",
    "code": 53,
    "weather": "毛毛雨",
    "is_rain": true,
-   "tmax": 10.3,
-   "tmin": 7.5,
-   "prcp_mm": 5.4,
-   "wind_kmh": 9.7,
-   "rhum_pct": 91
+   "tmax": 9.9,
+   "tmin": 7.2,
+   "prcp_mm": 6.3,
+   "wind_kmh": 10.1,
+   "rhum_pct": 87
   },
   {
    "date": "2026-12-15",
    "code": 53,
    "weather": "毛毛雨",
    "is_rain": true,
-   "tmax": 8.1,
-   "tmin": 5.5,
+   "tmax": 7.9,
+   "tmin": 5.7,
    "prcp_mm": 7.8,
-   "wind_kmh": 10.3,
+   "wind_kmh": 10.2,
    "rhum_pct": 90
   },
   {
@@ -460,11 +460,11 @@
    "code": 51,
    "weather": "小毛毛雨",
    "is_rain": true,
-   "tmax": 7.9,
-   "tmin": 5.4,
-   "prcp_mm": 1.2,
-   "wind_kmh": 6.8,
-   "rhum_pct": 87
+   "tmax": 8.6,
+   "tmin": 5.5,
+   "prcp_mm": 1.8,
+   "wind_kmh": 7.6,
+   "rhum_pct": 86
   }
  ]
 }
