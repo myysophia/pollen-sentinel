@@ -7,7 +7,7 @@
   "lat": 39.654,
   "lon": 106.795
  },
- "fetched_at": "2026-12-11T02:46:51",
+ "fetched_at": "2026-12-11T11:50:24",
  "pollen": [
   {
    "date": "2026-11-01",
@@ -394,77 +394,77 @@
    "code": 1,
    "weather": "基本晴朗",
    "is_rain": false,
-   "tmax": -0.6,
-   "tmin": -11.4,
+   "tmax": -0.8,
+   "tmin": -11.9,
    "prcp_mm": 0.0,
-   "wind_kmh": 12.1,
-   "rhum_pct": 59
+   "wind_kmh": 9.6,
+   "rhum_pct": 63
   },
   {
    "date": "2026-12-12",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": -0.5,
-   "tmin": -10.4,
+   "tmax": -1.0,
+   "tmin": -11.0,
    "prcp_mm": 0.0,
-   "wind_kmh": 9.6,
-   "rhum_pct": 63
+   "wind_kmh": 9.3,
+   "rhum_pct": 68
   },
   {
    "date": "2026-12-13",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": -0.5,
-   "tmin": -11.0,
+   "tmax": -1.2,
+   "tmin": -11.6,
    "prcp_mm": 0.0,
-   "wind_kmh": 7.6,
-   "rhum_pct": 61
+   "wind_kmh": 7.2,
+   "rhum_pct": 66
   },
   {
    "date": "2026-12-14",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 1.6,
-   "tmin": -5.8,
+   "tmax": 0.6,
+   "tmin": -5.7,
    "prcp_mm": 0.0,
-   "wind_kmh": 5.8,
-   "rhum_pct": 56
+   "wind_kmh": 4.6,
+   "rhum_pct": 62
   },
   {
    "date": "2026-12-15",
    "code": 71,
    "weather": "小雪",
    "is_rain": true,
-   "tmax": -0.2,
-   "tmin": -4.9,
-   "prcp_mm": 1.5,
-   "wind_kmh": 15.7,
-   "rhum_pct": 76
+   "tmax": -1.2,
+   "tmin": -8.2,
+   "prcp_mm": 2.0,
+   "wind_kmh": 13.2,
+   "rhum_pct": 80
   },
   {
    "date": "2026-12-16",
-   "code": 2,
-   "weather": "多云",
-   "is_rain": false,
-   "tmax": -1.1,
-   "tmin": -9.3,
-   "prcp_mm": 0.0,
-   "wind_kmh": 7.9,
-   "rhum_pct": 63
-  },
-  {
-   "date": "2026-12-17",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": -2.8,
-   "tmin": -12.4,
+   "tmax": -2.9,
+   "tmin": -11.9,
    "prcp_mm": 0.0,
-   "wind_kmh": 9.7,
-   "rhum_pct": 62
+   "wind_kmh": 4.4,
+   "rhum_pct": 71
+  },
+  {
+   "date": "2026-12-17",
+   "code": 2,
+   "weather": "多云",
+   "is_rain": false,
+   "tmax": -4.9,
+   "tmin": -14.6,
+   "prcp_mm": 0.0,
+   "wind_kmh": 5.1,
+   "rhum_pct": 67
   }
  ]
 }

@@ -7,7 +7,7 @@
   "lat": 38.304,
   "lon": 116.839
  },
- "fetched_at": "2026-12-11T02:46:52",
+ "fetched_at": "2026-12-11T11:50:26",
  "pollen": [
   {
    "date": "2026-11-01",
@@ -397,7 +397,7 @@
    "tmax": 2.0,
    "tmin": -4.7,
    "prcp_mm": 0.0,
-   "wind_kmh": 10.8,
+   "wind_kmh": 10.0,
    "rhum_pct": 76
   },
   {
@@ -405,66 +405,66 @@
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 2.5,
-   "tmin": -4.3,
+   "tmax": 2.3,
+   "tmin": -4.2,
    "prcp_mm": 0.0,
-   "wind_kmh": 9.4,
+   "wind_kmh": 9.3,
    "rhum_pct": 72
   },
   {
    "date": "2026-12-13",
-   "code": 71,
-   "weather": "小雪",
-   "is_rain": true,
-   "tmax": 2.4,
-   "tmin": -3.5,
-   "prcp_mm": 0.1,
-   "wind_kmh": 20.5,
-   "rhum_pct": 75
+   "code": 3,
+   "weather": "阴",
+   "is_rain": false,
+   "tmax": 2.5,
+   "tmin": -3.3,
+   "prcp_mm": 0.0,
+   "wind_kmh": 20.1,
+   "rhum_pct": 73
   },
   {
    "date": "2026-12-14",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": -1.1,
-   "tmin": -5.8,
+   "tmax": -1.4,
+   "tmin": -5.5,
    "prcp_mm": 0.0,
-   "wind_kmh": 15.1,
-   "rhum_pct": 39
+   "wind_kmh": 15.7,
+   "rhum_pct": 37
   },
   {
    "date": "2026-12-15",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 0.5,
-   "tmin": -6.8,
+   "tmax": -0.1,
+   "tmin": -6.7,
    "prcp_mm": 0.0,
-   "wind_kmh": 6.8,
-   "rhum_pct": 28
+   "wind_kmh": 7.7,
+   "rhum_pct": 26
   },
   {
    "date": "2026-12-16",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 0.8,
-   "tmin": -4.0,
+   "tmax": 1.6,
+   "tmin": -4.6,
    "prcp_mm": 0.0,
-   "wind_kmh": 9.3,
-   "rhum_pct": 39
+   "wind_kmh": 10.6,
+   "rhum_pct": 32
   },
   {
    "date": "2026-12-17",
-   "code": 2,
-   "weather": "多云",
+   "code": 0,
+   "weather": "晴",
    "is_rain": false,
-   "tmax": 4.1,
-   "tmin": -4.9,
+   "tmax": 4.6,
+   "tmin": -4.8,
    "prcp_mm": 0.0,
-   "wind_kmh": 12.8,
-   "rhum_pct": 58
+   "wind_kmh": 17.4,
+   "rhum_pct": 50
   }
  ]
 }
