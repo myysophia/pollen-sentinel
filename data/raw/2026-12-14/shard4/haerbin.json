@@ -7,7 +7,7 @@
   "lat": 45.803,
   "lon": 126.535
  },
- "fetched_at": "2026-12-14T01:12:29",
+ "fetched_at": "2026-12-14T10:18:33",
  "pollen": [
   {
    "date": "2026-11-04",
@@ -394,77 +394,80 @@
    "code": 0,
    "weather": "晴",
    "is_rain": false,
-   "tmax": -15.0,
-   "tmin": -23.0,
+   "tmax": -15.1,
+   "tmin": -23.5,
    "prcp_mm": 0.0,
-   "wind_kmh": 4.5,
-   "rhum_pct": 66
+   "wind_kmh": 4.8,
+   "rhum_pct": 68
   },
   {
    "date": "2026-12-15",
    "code": 0,
    "weather": "晴",
    "is_rain": false,
-   "tmax": -10.3,
-   "tmin": -20.9,
+   "tmax": -10.6,
+   "tmin": -21.0,
    "prcp_mm": 0.0,
-   "wind_kmh": 8.7,
-   "rhum_pct": 58
+   "wind_kmh": 8.8,
+   "rhum_pct": 61
   },
   {
    "date": "2026-12-16",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": -6.6,
-   "tmin": -15.4,
+   "tmax": -7.1,
+   "tmin": -15.8,
    "prcp_mm": 0.0,
-   "wind_kmh": 9.6,
-   "rhum_pct": 53
+   "wind_kmh": 9.2,
+   "rhum_pct": 55
   },
   {
    "date": "2026-12-17",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": -7.0,
-   "tmin": -14.4,
+   "tmax": -7.4,
+   "tmin": -14.3,
    "prcp_mm": 0.0,
-   "wind_kmh": 14.2,
-   "rhum_pct": 60
-  },
-  {
-   "date": "2026-12-18",
-   "code": 2,
-   "weather": "多云",
-   "is_rain": false,
-   "tmax": -10.5,
-   "tmin": -16.6,
-   "prcp_mm": 0.0,
-   "wind_kmh": 17.3,
+   "wind_kmh": 14.8,
    "rhum_pct": 62
   },
   {
-   "date": "2026-12-19",
-   "code": 1,
-   "weather": "基本晴朗",
+   "date": "2026-12-18",
+   "code": 0,
+   "weather": "晴",
    "is_rain": false,
-   "tmax": -15.5,
-   "tmin": -19.7,
+   "tmax": -11.6,
+   "tmin": -17.5,
    "prcp_mm": 0.0,
-   "wind_kmh": 12.0,
-   "rhum_pct": 58
+   "wind_kmh": 18.7,
+   "rhum_pct": 59
+  },
+  {
+   "date": "2026-12-19",
+   "code": 0,
+   "weather": "晴",
+   "is_rain": false,
+   "tmax": -16.3,
+   "tmin": -20.5,
+   "prcp_mm": 0.0,
+   "wind_kmh": 11.3,
+   "rhum_pct": 55
   },
   {
    "date": "2026-12-20",
-   "code": 1,
-   "weather": "基本晴朗",
+   "code": 0,
+   "weather": "晴",
    "is_rain": false,
    "tmax": -8.8,
-   "tmin": -19.7,
+   "tmin": -20.4,
    "prcp_mm": 0.0,
-   "wind_kmh": 14.4,
-   "rhum_pct": 42
+   "wind_kmh": 14.0,
+   "rhum_pct": 46
+  }
+ ]
+}hum_pct": 42
   }
  ]
 }
