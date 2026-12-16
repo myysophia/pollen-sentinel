@@ -7,7 +7,7 @@
   "lat": 31.491,
   "lon": 120.312
  },
- "fetched_at": "2026-12-16T04:27:39",
+ "fetched_at": "2026-12-16T09:59:57",
  "pollen": [
   {
    "date": "2026-11-06",
@@ -394,9 +394,9 @@
    "code": 75,
    "weather": "大雪",
    "is_rain": true,
-   "tmax": 3.0,
-   "tmin": 1.1,
-   "prcp_mm": 6.3,
+   "tmax": 3.2,
+   "tmin": 1.0,
+   "prcp_mm": 5.1,
    "wind_kmh": 14.1,
    "rhum_pct": 87
   },
@@ -405,66 +405,66 @@
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 5.9,
-   "tmin": -0.8,
+   "tmax": 6.0,
+   "tmin": -0.2,
    "prcp_mm": 0.0,
-   "wind_kmh": 10.7,
-   "rhum_pct": 74
+   "wind_kmh": 11.0,
+   "rhum_pct": 75
   },
   {
    "date": "2026-12-18",
-   "code": 55,
-   "weather": "浓毛毛雨",
-   "is_rain": true,
-   "tmax": 7.0,
-   "tmin": 3.0,
-   "prcp_mm": 7.0,
-   "wind_kmh": 20.3,
-   "rhum_pct": 88
-  },
-  {
-   "date": "2026-12-19",
    "code": 80,
    "weather": "阵雨",
    "is_rain": true,
-   "tmax": 6.0,
-   "tmin": 3.5,
-   "prcp_mm": 32.5,
-   "wind_kmh": 25.9,
-   "rhum_pct": 94
+   "tmax": 7.4,
+   "tmin": 3.6,
+   "prcp_mm": 7.6,
+   "wind_kmh": 21.8,
+   "rhum_pct": 86
+  },
+  {
+   "date": "2026-12-19",
+   "code": 73,
+   "weather": "中雪",
+   "is_rain": true,
+   "tmax": 6.1,
+   "tmin": 1.6,
+   "prcp_mm": 26.0,
+   "wind_kmh": 28.1,
+   "rhum_pct": 96
   },
   {
    "date": "2026-12-20",
    "code": 51,
    "weather": "小毛毛雨",
    "is_rain": true,
-   "tmax": 6.3,
-   "tmin": -0.5,
-   "prcp_mm": 1.5,
-   "wind_kmh": 21.0,
-   "rhum_pct": 78
+   "tmax": 6.1,
+   "tmin": -0.7,
+   "prcp_mm": 1.6,
+   "wind_kmh": 19.3,
+   "rhum_pct": 82
   },
   {
    "date": "2026-12-21",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 5.4,
-   "tmin": -1.3,
+   "tmax": 4.7,
+   "tmin": -1.9,
    "prcp_mm": 0.0,
-   "wind_kmh": 12.5,
-   "rhum_pct": 75
+   "wind_kmh": 12.4,
+   "rhum_pct": 76
   },
   {
    "date": "2026-12-22",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 8.9,
-   "tmin": 0.5,
+   "tmax": 8.8,
+   "tmin": 0.2,
    "prcp_mm": 0.0,
-   "wind_kmh": 13.9,
-   "rhum_pct": 75
+   "wind_kmh": 11.2,
+   "rhum_pct": 76
   }
  ]
 }

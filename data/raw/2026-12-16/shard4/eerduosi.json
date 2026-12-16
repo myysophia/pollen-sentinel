@@ -7,7 +7,7 @@
   "lat": 39.609,
   "lon": 109.781
  },
- "fetched_at": "2026-12-16T04:27:35",
+ "fetched_at": "2026-12-16T09:59:39",
  "pollen": [
   {
    "date": "2026-11-06",
@@ -395,76 +395,76 @@
    "weather": "小雪",
    "is_rain": true,
    "tmax": -5.5,
-   "tmin": -13.3,
-   "prcp_mm": 0.7,
+   "tmin": -12.1,
+   "prcp_mm": 0.5,
    "wind_kmh": 12.9,
-   "rhum_pct": 79
+   "rhum_pct": 78
   },
   {
    "date": "2026-12-17",
    "code": 2,
    "weather": "多云",
    "is_rain": false,
-   "tmax": -8.9,
-   "tmin": -16.6,
+   "tmax": -8.4,
+   "tmin": -16.1,
    "prcp_mm": 0.0,
-   "wind_kmh": 13.4,
-   "rhum_pct": 69
+   "wind_kmh": 14.4,
+   "rhum_pct": 68
   },
   {
    "date": "2026-12-18",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": -7.7,
-   "tmin": -16.8,
+   "tmax": -7.2,
+   "tmin": -16.2,
    "prcp_mm": 0.0,
-   "wind_kmh": 9.5,
-   "rhum_pct": 63
+   "wind_kmh": 9.4,
+   "rhum_pct": 61
   },
   {
    "date": "2026-12-19",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": -7.8,
-   "tmin": -18.4,
+   "tmax": -7.1,
+   "tmin": -18.5,
    "prcp_mm": 0.0,
-   "wind_kmh": 8.2,
-   "rhum_pct": 63
+   "wind_kmh": 9.7,
+   "rhum_pct": 57
   },
   {
    "date": "2026-12-20",
    "code": 0,
    "weather": "晴",
    "is_rain": false,
-   "tmax": -5.1,
-   "tmin": -17.8,
+   "tmax": -5.0,
+   "tmin": -17.2,
    "prcp_mm": 0.0,
-   "wind_kmh": 11.2,
-   "rhum_pct": 61
+   "wind_kmh": 14.3,
+   "rhum_pct": 59
   },
   {
    "date": "2026-12-21",
-   "code": 1,
-   "weather": "基本晴朗",
+   "code": 0,
+   "weather": "晴",
    "is_rain": false,
-   "tmax": -4.5,
-   "tmin": -18.2,
+   "tmax": -4.1,
+   "tmin": -17.7,
    "prcp_mm": 0.0,
-   "wind_kmh": 9.7,
-   "rhum_pct": 63
+   "wind_kmh": 8.9,
+   "rhum_pct": 62
   },
   {
    "date": "2026-12-22",
-   "code": 2,
-   "weather": "多云",
+   "code": 3,
+   "weather": "阴",
    "is_rain": false,
    "tmax": -1.5,
-   "tmin": -15.6,
+   "tmin": -15.0,
    "prcp_mm": 0.0,
-   "wind_kmh": 9.1,
-   "rhum_pct": 61
+   "wind_kmh": 4.2,
+   "rhum_pct": 57
   }
  ]
 }

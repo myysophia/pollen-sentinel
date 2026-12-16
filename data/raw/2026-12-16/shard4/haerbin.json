@@ -7,7 +7,7 @@
   "lat": 45.803,
   "lon": 126.535
  },
- "fetched_at": "2026-12-16T04:27:34",
+ "fetched_at": "2026-12-16T09:59:38",
  "pollen": [
   {
    "date": "2026-11-06",
@@ -394,77 +394,77 @@
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": -7.5,
+   "tmax": -7.3,
    "tmin": -15.5,
    "prcp_mm": 0.0,
    "wind_kmh": 9.6,
-   "rhum_pct": 56
+   "rhum_pct": 59
   },
   {
    "date": "2026-12-17",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": -8.2,
-   "tmin": -15.7,
+   "tmax": -7.6,
+   "tmin": -15.5,
    "prcp_mm": 0.0,
-   "wind_kmh": 13.5,
-   "rhum_pct": 66
+   "wind_kmh": 14.0,
+   "rhum_pct": 67
   },
   {
    "date": "2026-12-18",
    "code": 0,
    "weather": "晴",
    "is_rain": false,
-   "tmax": -11.3,
-   "tmin": -16.7,
+   "tmax": -11.5,
+   "tmin": -16.6,
    "prcp_mm": 0.0,
-   "wind_kmh": 19.9,
-   "rhum_pct": 60
+   "wind_kmh": 20.7,
+   "rhum_pct": 59
   },
   {
    "date": "2026-12-19",
    "code": 0,
    "weather": "晴",
    "is_rain": false,
-   "tmax": -15.1,
-   "tmin": -20.5,
+   "tmax": -16.5,
+   "tmin": -20.9,
    "prcp_mm": 0.0,
-   "wind_kmh": 13.3,
-   "rhum_pct": 52
+   "wind_kmh": 15.2,
+   "rhum_pct": 51
   },
   {
    "date": "2026-12-20",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": -8.1,
-   "tmin": -17.8,
+   "tmax": -9.1,
+   "tmin": -19.3,
    "prcp_mm": 0.0,
-   "wind_kmh": 12.1,
-   "rhum_pct": 50
+   "wind_kmh": 14.1,
+   "rhum_pct": 49
   },
   {
    "date": "2026-12-21",
-   "code": 1,
-   "weather": "基本晴朗",
+   "code": 2,
+   "weather": "多云",
    "is_rain": false,
-   "tmax": -9.7,
-   "tmin": -19.1,
+   "tmax": -9.8,
+   "tmin": -19.7,
    "prcp_mm": 0.0,
-   "wind_kmh": 13.2,
-   "rhum_pct": 67
+   "wind_kmh": 14.9,
+   "rhum_pct": 66
   },
   {
    "date": "2026-12-22",
    "code": 0,
    "weather": "晴",
    "is_rain": false,
-   "tmax": -5.5,
-   "tmin": -12.9,
+   "tmax": -5.8,
+   "tmin": -14.1,
    "prcp_mm": 0.0,
-   "wind_kmh": 12.7,
-   "rhum_pct": 59
+   "wind_kmh": 15.0,
+   "rhum_pct": 63
   }
  ]
 }
