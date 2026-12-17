@@ -7,7 +7,7 @@
   "lat": 28.228,
   "lon": 112.939
  },
- "fetched_at": "2026-12-17T02:54:51",
+ "fetched_at": "2026-12-17T15:55:59",
  "pollen": [
   {
    "date": "2026-11-07",
@@ -375,8 +375,8 @@
    "level": "暂无",
    "color": "#C4A39F",
    "msg": "",
-   "created_at": "2026-12-16T23:30:00",
-   "kind": "forecast"
+   "created_at": "2026-12-17T23:30:00",
+   "kind": "observed"
   },
   {
    "date": "2026-12-18",
@@ -394,54 +394,54 @@
    "code": 81,
    "weather": "强阵雨",
    "is_rain": true,
-   "tmax": 7.7,
+   "tmax": 5.4,
    "tmin": -0.2,
-   "prcp_mm": 3.5,
-   "wind_kmh": 11.3,
-   "rhum_pct": 80
+   "prcp_mm": 5.5,
+   "wind_kmh": 11.4,
+   "rhum_pct": 85
   },
   {
    "date": "2026-12-18",
    "code": 81,
    "weather": "强阵雨",
    "is_rain": true,
-   "tmax": 4.8,
-   "tmin": 2.1,
-   "prcp_mm": 7.8,
-   "wind_kmh": 16.2,
-   "rhum_pct": 90
+   "tmax": 5.4,
+   "tmin": 2.2,
+   "prcp_mm": 8.4,
+   "wind_kmh": 16.1,
+   "rhum_pct": 87
   },
   {
    "date": "2026-12-19",
-   "code": 80,
-   "weather": "阵雨",
+   "code": 86,
+   "weather": "强阵雪",
    "is_rain": true,
-   "tmax": 2.5,
-   "tmin": 0.1,
-   "prcp_mm": 16.8,
-   "wind_kmh": 23.5,
-   "rhum_pct": 93
+   "tmax": 2.7,
+   "tmin": 0.6,
+   "prcp_mm": 16.3,
+   "wind_kmh": 21.5,
+   "rhum_pct": 94
   },
   {
    "date": "2026-12-20",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 2.3,
-   "tmin": -2.9,
+   "tmax": 2.8,
+   "tmin": -2.3,
    "prcp_mm": 0.0,
-   "wind_kmh": 15.3,
-   "rhum_pct": 84
+   "wind_kmh": 15.8,
+   "rhum_pct": 83
   },
   {
    "date": "2026-12-21",
    "code": 45,
    "weather": "雾",
    "is_rain": false,
-   "tmax": 5.9,
-   "tmin": -4.1,
+   "tmax": 7.0,
+   "tmin": -2.8,
    "prcp_mm": 0.0,
-   "wind_kmh": 8.9,
+   "wind_kmh": 9.1,
    "rhum_pct": 82
   },
   {
@@ -449,22 +449,22 @@
    "code": 45,
    "weather": "雾",
    "is_rain": false,
-   "tmax": 6.1,
-   "tmin": -2.8,
+   "tmax": 8.5,
+   "tmin": -1.9,
    "prcp_mm": 0.0,
-   "wind_kmh": 9.4,
-   "rhum_pct": 85
+   "wind_kmh": 13.0,
+   "rhum_pct": 77
   },
   {
    "date": "2026-12-23",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 6.5,
-   "tmin": 0.7,
+   "tmax": 9.0,
+   "tmin": 2.5,
    "prcp_mm": 0.0,
-   "wind_kmh": 11.0,
-   "rhum_pct": 78
+   "wind_kmh": 13.3,
+   "rhum_pct": 75
   }
  ]
 }
