@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-18T15:53:49",
- "today": "2026-12-18",
+ "fetched_at": "2026-12-19T01:46:25",
+ "today": "2026-12-19",
  "mode": "assembled",
  "cities_ok": 53,
  "cities_failed": [],
- "pollen_rows": 13343,
- "weather_rows": 5936,
+ "pollen_rows": 13442,
+ "weather_rows": 5989,
  "cities": [
   {
    "en": "baoding",
@@ -112,10 +112,10 @@
    "name": "重庆",
    "prov": "重庆",
    "ok": true,
-   "latest_date": "2026-12-16",
+   "latest_date": "2026-12-18",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 31
+   "real_days": 32
   },
   {
    "en": "dalian",
@@ -142,10 +142,10 @@
    "name": "福州",
    "prov": "福建",
    "ok": true,
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-18",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 30
+   "real_days": 31
   },
   {
    "en": "guangzhou",
@@ -242,7 +242,7 @@
    "name": "昆明",
    "prov": "云南",
    "ok": true,
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "latest_level": "低",
    "latest_code": 2,
    "real_days": 34
@@ -265,7 +265,7 @@
    "latest_date": "2026-12-03",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 14
+   "real_days": 13
   },
   {
    "en": "liaocheng",
