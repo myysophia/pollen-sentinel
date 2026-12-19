@@ -7,7 +7,7 @@
   "lat": 37.871,
   "lon": 112.549
  },
- "fetched_at": "2026-12-19T01:45:37",
+ "fetched_at": "2026-12-19T15:05:27",
  "pollen": [
   {
    "date": "2026-11-09",
@@ -394,77 +394,77 @@
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": -0.5,
-   "tmin": -8.3,
+   "tmax": -0.4,
+   "tmin": -8.5,
    "prcp_mm": 0.0,
-   "wind_kmh": 10.0,
-   "rhum_pct": 34
+   "wind_kmh": 11.1,
+   "rhum_pct": 36
   },
   {
    "date": "2026-12-20",
    "code": 0,
    "weather": "晴",
    "is_rain": false,
-   "tmax": 2.0,
-   "tmin": -9.2,
+   "tmax": 1.7,
+   "tmin": -9.0,
    "prcp_mm": 0.0,
-   "wind_kmh": 13.6,
+   "wind_kmh": 14.9,
    "rhum_pct": 36
   },
   {
    "date": "2026-12-21",
-   "code": 0,
-   "weather": "晴",
+   "code": 3,
+   "weather": "阴",
    "is_rain": false,
-   "tmax": 1.4,
-   "tmin": -8.7,
+   "tmax": 1.5,
+   "tmin": -8.6,
    "prcp_mm": 0.0,
-   "wind_kmh": 8.6,
-   "rhum_pct": 38
+   "wind_kmh": 8.3,
+   "rhum_pct": 37
   },
   {
    "date": "2026-12-22",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 4.2,
-   "tmin": -6.6,
+   "tmax": 3.7,
+   "tmin": -6.3,
    "prcp_mm": 0.0,
-   "wind_kmh": 8.7,
-   "rhum_pct": 34
+   "wind_kmh": 11.5,
+   "rhum_pct": 32
   },
   {
    "date": "2026-12-23",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 6.6,
-   "tmin": -4.3,
+   "tmax": 6.1,
+   "tmin": -5.4,
    "prcp_mm": 0.0,
-   "wind_kmh": 9.4,
-   "rhum_pct": 34
+   "wind_kmh": 9.7,
+   "rhum_pct": 30
   },
   {
    "date": "2026-12-24",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 4.5,
-   "tmin": -2.9,
+   "tmax": 4.6,
+   "tmin": -3.5,
    "prcp_mm": 0.0,
-   "wind_kmh": 20.2,
-   "rhum_pct": 33
+   "wind_kmh": 21.4,
+   "rhum_pct": 32
   },
   {
    "date": "2026-12-25",
    "code": 2,
    "weather": "多云",
    "is_rain": false,
-   "tmax": 1.0,
-   "tmin": -6.2,
+   "tmax": -0.7,
+   "tmin": -6.1,
    "prcp_mm": 0.0,
-   "wind_kmh": 19.9,
-   "rhum_pct": 36
+   "wind_kmh": 21.6,
+   "rhum_pct": 33
   }
  ]
 }
