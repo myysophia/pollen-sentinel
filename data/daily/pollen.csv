@@ -13979,6 +13979,7 @@ date,city,city_name,level_code,level,kind,created_at
 2026-12-25,changsha,长沙,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,chengde,承德,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,chengdu,成都,-1,暂无,forecast,2026-12-24T23:30:00
+2026-12-25,chengdu,成都,-1,暂无,observed,2026-12-25T23:30:00
 2026-12-25,chifeng,赤峰,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,chongqing,重庆,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,dalian,大连,-1,暂无,forecast,2026-12-24T23:30:00
@@ -13997,6 +13998,7 @@ date,city,city_name,level_code,level,kind,created_at
 2026-12-25,kunming,昆明,1,很低,forecast,2026-12-24T22:34:06
 2026-12-25,lanzhou,兰州,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,lasa,拉萨,-1,暂无,forecast,2026-12-24T23:30:00
+2026-12-25,lasa,拉萨,-1,暂无,observed,2026-12-25T23:30:00
 2026-12-25,liaocheng,聊城,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,liupanshui,六盘水,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,nanchang,南昌,-1,暂无,forecast,2026-12-24T23:30:00
@@ -14004,17 +14006,21 @@ date,city,city_name,level_code,level,kind,created_at
 2026-12-25,nanning,南宁,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,shanghai,上海,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,shenyang,沈阳,-1,暂无,forecast,2026-12-24T23:30:00
+2026-12-25,shenyang,沈阳,-1,暂无,observed,2026-12-25T23:30:00
 2026-12-25,shenzhen,深圳,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,shijiazhuang,石家庄,-1,暂无,forecast,2026-12-24T23:30:00
+2026-12-25,shijiazhuang,石家庄,-1,暂无,observed,2026-12-25T23:30:00
 2026-12-25,taiyuan,太原,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,tianjin,天津,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,wuhai,乌海,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,wuhan,武汉,-1,暂无,forecast,2026-12-24T23:30:00
+2026-12-25,wuhan,武汉,-1,暂无,observed,2026-12-25T23:30:00
 2026-12-25,wulanhaote,乌兰浩特,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,wulumuqi,乌鲁木齐,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,wuxi,无锡,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,xian,西安,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,xianyang,咸阳,-1,暂无,forecast,2026-12-24T23:30:00
+2026-12-25,xianyang,咸阳,-1,暂无,observed,2026-12-25T23:30:00
 2026-12-25,xining,西宁,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,yanan,延安,-1,暂无,forecast,2026-12-24T23:30:00
 2026-12-25,yangzhou,扬州,-1,暂无,forecast,2026-12-24T23:30:00
