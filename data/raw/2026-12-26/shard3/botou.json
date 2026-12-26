@@ -7,7 +7,7 @@
   "lat": 38.084,
   "lon": 116.576
  },
- "fetched_at": "2026-12-26T02:40:48",
+ "fetched_at": "2026-12-26T15:48:16",
  "pollen": [
   {
    "date": "2026-11-16",
@@ -375,8 +375,8 @@
    "level": "暂无",
    "color": "#C4A39F",
    "msg": "",
-   "created_at": "2026-12-25T23:30:00",
-   "kind": "forecast"
+   "created_at": "2026-12-26T23:30:00",
+   "kind": "observed"
   },
   {
    "date": "2026-12-27",
@@ -394,77 +394,77 @@
    "code": 0,
    "weather": "晴",
    "is_rain": false,
-   "tmax": -0.8,
+   "tmax": -0.2,
    "tmin": -9.5,
    "prcp_mm": 0.0,
-   "wind_kmh": 19.5,
-   "rhum_pct": 21
+   "wind_kmh": 17.2,
+   "rhum_pct": 22
   },
   {
    "date": "2026-12-27",
    "code": 0,
    "weather": "晴",
    "is_rain": false,
-   "tmax": 5.3,
-   "tmin": -6.9,
+   "tmax": 5.0,
+   "tmin": -7.4,
    "prcp_mm": 0.0,
-   "wind_kmh": 16.3,
-   "rhum_pct": 18
+   "wind_kmh": 15.8,
+   "rhum_pct": 21
   },
   {
    "date": "2026-12-28",
    "code": 2,
    "weather": "多云",
    "is_rain": false,
-   "tmax": 4.1,
-   "tmin": -5.3,
+   "tmax": 4.0,
+   "tmin": -5.0,
    "prcp_mm": 0.0,
-   "wind_kmh": 12.6,
-   "rhum_pct": 28
+   "wind_kmh": 14.1,
+   "rhum_pct": 31
   },
   {
    "date": "2026-12-29",
-   "code": 2,
-   "weather": "多云",
-   "is_rain": false,
-   "tmax": 6.2,
-   "tmin": -6.6,
-   "prcp_mm": 0.0,
-   "wind_kmh": 7.7,
-   "rhum_pct": 42
-  },
-  {
-   "date": "2026-12-30",
-   "code": 51,
-   "weather": "小毛毛雨",
-   "is_rain": true,
-   "tmax": 5.8,
-   "tmin": -3.3,
-   "prcp_mm": 0.3,
-   "wind_kmh": 10.5,
-   "rhum_pct": 52
-  },
-  {
-   "date": "2026-12-31",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 1.2,
-   "tmin": -7.7,
+   "tmax": 6.6,
+   "tmin": -6.1,
    "prcp_mm": 0.0,
-   "wind_kmh": 33.4,
-   "rhum_pct": 40
+   "wind_kmh": 7.4,
+   "rhum_pct": 41
+  },
+  {
+   "date": "2026-12-30",
+   "code": 3,
+   "weather": "阴",
+   "is_rain": false,
+   "tmax": 4.0,
+   "tmin": -1.8,
+   "prcp_mm": 0.0,
+   "wind_kmh": 8.7,
+   "rhum_pct": 54
+  },
+  {
+   "date": "2026-12-31",
+   "code": 71,
+   "weather": "小雪",
+   "is_rain": true,
+   "tmax": 3.0,
+   "tmin": -9.0,
+   "prcp_mm": 0.9,
+   "wind_kmh": 31.7,
+   "rhum_pct": 53
   },
   {
    "date": "2027-01-01",
    "code": 0,
    "weather": "晴",
    "is_rain": false,
-   "tmax": 1.6,
-   "tmin": -7.7,
+   "tmax": -1.0,
+   "tmin": -10.5,
    "prcp_mm": 0.0,
-   "wind_kmh": 19.5,
-   "rhum_pct": 15
+   "wind_kmh": 29.8,
+   "rhum_pct": 17
   }
  ]
 }
