@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-27T02:03:54",
+ "fetched_at": "2026-12-27T16:26:24",
  "today": "2026-12-27",
  "mode": "assembled",
  "cities_ok": 53,
  "cities_failed": [],
- "pollen_rows": 14290,
- "weather_rows": 6413,
+ "pollen_rows": 14297,
+ "weather_rows": 6420,
  "cities": [
   {
    "en": "baoding",
@@ -112,10 +112,10 @@
    "name": "重庆",
    "prov": "重庆",
    "ok": true,
-   "latest_date": "2026-12-25",
+   "latest_date": "2026-12-27",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 26
+   "real_days": 27
   },
   {
    "en": "dalian",
