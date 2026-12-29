@@ -14399,6 +14399,7 @@ date,city,city_name,level_code,level,kind,created_at
 2026-12-29,beijing,北京,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,botou,泊头,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,cangzhou,沧州,-1,暂无,forecast,2026-12-28T23:30:00
+2026-12-29,cangzhou,沧州,-1,暂无,observed,2026-12-29T23:30:00
 2026-12-29,changchun,长春,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,changsha,长沙,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,chengde,承德,-1,暂无,forecast,2026-12-28T23:30:00
@@ -14419,11 +14420,13 @@ date,city,city_name,level_code,level,kind,created_at
 2026-12-29,jiuquan,酒泉,-1,暂无,forecast,
 2026-12-29,jiuquan,酒泉,-1,暂无,observed,
 2026-12-29,kunming,昆明,-1,暂无,forecast,2026-12-28T23:30:00
+2026-12-29,kunming,昆明,-1,暂无,observed,2026-12-29T23:30:00
 2026-12-29,lanzhou,兰州,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,lasa,拉萨,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,liaocheng,聊城,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,liupanshui,六盘水,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,nanchang,南昌,-1,暂无,forecast,2026-12-28T23:30:00
+2026-12-29,nanchang,南昌,-1,暂无,observed,2026-12-29T23:30:00
 2026-12-29,nanchong,南充,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,nanning,南宁,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,shanghai,上海,-1,暂无,forecast,2026-12-28T23:30:00
@@ -14432,7 +14435,9 @@ date,city,city_name,level_code,level,kind,created_at
 2026-12-29,shijiazhuang,石家庄,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,taiyuan,太原,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,tianjin,天津,-1,暂无,forecast,2026-12-28T23:30:00
+2026-12-29,tianjin,天津,-1,暂无,observed,2026-12-29T23:30:00
 2026-12-29,wuhai,乌海,-1,暂无,forecast,2026-12-28T23:30:00
+2026-12-29,wuhai,乌海,-1,暂无,observed,2026-12-29T23:30:00
 2026-12-29,wuhan,武汉,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,wulanhaote,乌兰浩特,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,wulumuqi,乌鲁木齐,-1,暂无,forecast,2026-12-28T23:30:00
@@ -14444,10 +14449,12 @@ date,city,city_name,level_code,level,kind,created_at
 2026-12-29,yangzhou,扬州,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,yantai,烟台,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,yinchuan,银川,-1,暂无,forecast,2026-12-28T23:30:00
+2026-12-29,yinchuan,银川,-1,暂无,observed,2026-12-29T23:30:00
 2026-12-29,yulin,榆林,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,zhangjiakou,张家口,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,zhengzhou,郑州,-1,暂无,forecast,2026-12-28T23:30:00
 2026-12-29,zibo,淄博,-1,暂无,forecast,2026-12-28T23:30:00
+2026-12-29,zibo,淄博,-1,暂无,observed,2026-12-29T23:30:00
 2026-12-30,baoding,保定,-1,暂无,forecast,
 2026-12-30,baotou,包头,-1,暂无,forecast,
 2026-12-30,beijing,北京,-1,暂无,forecast,
