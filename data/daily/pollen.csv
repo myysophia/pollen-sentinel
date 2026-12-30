@@ -14506,6 +14506,7 @@ date,city,city_name,level_code,level,kind,created_at
 2026-12-30,botou,泊头,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,cangzhou,沧州,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,changchun,长春,-1,暂无,forecast,2026-12-29T23:30:00
+2026-12-30,changchun,长春,-1,暂无,observed,2026-12-30T23:30:00
 2026-12-30,changsha,长沙,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,chengde,承德,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,chengdu,成都,-1,暂无,forecast,2026-12-29T23:30:00
@@ -14529,6 +14530,7 @@ date,city,city_name,level_code,level,kind,created_at
 2026-12-30,lasa,拉萨,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,liaocheng,聊城,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,liupanshui,六盘水,-1,暂无,forecast,2026-12-29T23:30:00
+2026-12-30,liupanshui,六盘水,-1,暂无,observed,2026-12-30T23:30:00
 2026-12-30,nanchang,南昌,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,nanchong,南充,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,nanning,南宁,-1,暂无,forecast,2026-12-29T23:30:00
@@ -14541,13 +14543,17 @@ date,city,city_name,level_code,level,kind,created_at
 2026-12-30,wuhai,乌海,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,wuhan,武汉,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,wulanhaote,乌兰浩特,-1,暂无,forecast,2026-12-29T23:30:00
+2026-12-30,wulanhaote,乌兰浩特,-1,暂无,observed,2026-12-30T23:30:00
 2026-12-30,wulumuqi,乌鲁木齐,-1,暂无,forecast,2026-12-29T23:30:00
+2026-12-30,wulumuqi,乌鲁木齐,-1,暂无,observed,2026-12-30T23:30:00
 2026-12-30,wuxi,无锡,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,xian,西安,-1,暂无,forecast,2026-12-29T23:30:00
+2026-12-30,xian,西安,-1,暂无,observed,2026-12-30T23:30:00
 2026-12-30,xianyang,咸阳,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,xining,西宁,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,yanan,延安,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,yangzhou,扬州,-1,暂无,forecast,2026-12-29T23:30:00
+2026-12-30,yangzhou,扬州,-1,暂无,observed,2026-12-30T23:30:00
 2026-12-30,yantai,烟台,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,yinchuan,银川,-1,暂无,forecast,2026-12-29T23:30:00
 2026-12-30,yulin,榆林,-1,暂无,forecast,2026-12-29T23:30:00
