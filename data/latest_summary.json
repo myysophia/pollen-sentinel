@@ -1,11 +1,11 @@
 {
- "fetched_at": "2027-01-01T03:22:19",
+ "fetched_at": "2027-01-01T17:38:55",
  "today": "2027-01-01",
  "mode": "assembled",
  "cities_ok": 53,
  "cities_failed": [],
- "pollen_rows": 14820,
- "weather_rows": 6678,
+ "pollen_rows": 14827,
+ "weather_rows": 6685,
  "cities": [
   {
    "en": "baoding",
@@ -152,10 +152,10 @@
    "name": "广州",
    "prov": "广东",
    "ok": true,
-   "latest_date": "2026-12-27",
+   "latest_date": "2027-01-01",
    "latest_level": "很低",
    "latest_code": 1,
-   "real_days": 26
+   "real_days": 27
   },
   {
    "en": "guiyang",

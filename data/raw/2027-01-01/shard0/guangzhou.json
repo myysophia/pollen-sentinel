@@ -7,7 +7,7 @@
   "lat": 23.129,
   "lon": 113.264
  },
- "fetched_at": "2027-01-01T03:21:55",
+ "fetched_at": "2027-01-01T17:38:15",
  "pollen": [
   {
    "date": "2026-11-22",
@@ -371,12 +371,12 @@
   },
   {
    "date": "2027-01-01",
-   "level_code": -1,
-   "level": "暂无",
-   "color": "#C4A39F",
-   "msg": "",
-   "created_at": "2026-12-31T23:30:00",
-   "kind": "forecast"
+   "level_code": 1,
+   "level": "很低",
+   "color": "#81CB31",
+   "msg": "不易引发过敏反应。",
+   "created_at": "2027-01-01T19:33:45",
+   "kind": "observed"
   },
   {
    "date": "2027-01-02",
@@ -390,58 +390,47 @@
  ],
  "weather_forecast": [
   {
-   "date": "2027-01-01",
-   "code": 3,
-   "weather": "阴",
-   "is_rain": false,
-   "tmax": 16.6,
-   "tmin": 12.0,
-   "prcp_mm": 0.0,
-   "wind_kmh": 19.2,
-   "rhum_pct": 54
-  },
-  {
    "date": "2027-01-02",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 16.7,
+   "tmax": 15.9,
    "tmin": 10.1,
    "prcp_mm": 0.0,
-   "wind_kmh": 15.6,
-   "rhum_pct": 48
+   "wind_kmh": 15.3,
+   "rhum_pct": 49
   },
   {
    "date": "2027-01-03",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 17.6,
-   "tmin": 7.5,
+   "tmax": 17.5,
+   "tmin": 7.4,
    "prcp_mm": 0.0,
-   "wind_kmh": 11.0,
-   "rhum_pct": 46
+   "wind_kmh": 11.4,
+   "rhum_pct": 47
   },
   {
    "date": "2027-01-04",
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 18.7,
-   "tmin": 8.2,
+   "tmax": 18.3,
+   "tmin": 7.9,
    "prcp_mm": 0.0,
-   "wind_kmh": 8.4,
-   "rhum_pct": 54
+   "wind_kmh": 9.1,
+   "rhum_pct": 56
   },
   {
    "date": "2027-01-05",
-   "code": 1,
-   "weather": "基本晴朗",
+   "code": 3,
+   "weather": "阴",
    "is_rain": false,
-   "tmax": 19.5,
-   "tmin": 10.2,
+   "tmax": 19.8,
+   "tmin": 10.8,
    "prcp_mm": 0.0,
-   "wind_kmh": 12.2,
+   "wind_kmh": 11.3,
    "rhum_pct": 52
   },
   {
@@ -449,22 +438,33 @@
    "code": 3,
    "weather": "阴",
    "is_rain": false,
-   "tmax": 17.4,
-   "tmin": 10.0,
+   "tmax": 16.5,
+   "tmin": 8.8,
    "prcp_mm": 0.0,
-   "wind_kmh": 16.5,
-   "rhum_pct": 49
+   "wind_kmh": 18.1,
+   "rhum_pct": 52
   },
   {
    "date": "2027-01-07",
-   "code": 1,
-   "weather": "基本晴朗",
+   "code": 2,
+   "weather": "多云",
    "is_rain": false,
-   "tmax": 16.0,
-   "tmin": 6.9,
+   "tmax": 14.3,
+   "tmin": 5.6,
    "prcp_mm": 0.0,
-   "wind_kmh": 16.4,
+   "wind_kmh": 20.3,
    "rhum_pct": 36
+  },
+  {
+   "date": "2027-01-08",
+   "code": 3,
+   "weather": "阴",
+   "is_rain": false,
+   "tmax": 15.3,
+   "tmin": 3.7,
+   "prcp_mm": 0.0,
+   "wind_kmh": 13.9,
+   "rhum_pct": 41
   }
  ]
 }
