@@ -1,4 +1,4 @@
-=== date (runner TZ): Sat Jan  2 02:59:00 UTC 2027 ===
+=== date (runner TZ): Sat Jan  2 16:29:09 UTC 2027 ===
 === tree under data/raw ===
 data/raw/2026-09-04/baoding.json
 data/raw/2026-09-04/baotou.json
@@ -6459,9 +6459,9 @@ data/raw/2027-01-02/shard7/yanan.json
 snapshot count: 6456
 === assemble ===
 found 53 snapshot files: baoding,baotou,beijing,botou,cangzhou,changchun,changsha,chengde,chengdu,chifeng,chongqing,dalian,eerduosi,fuzhou,guangzhou,guiyang,haerbin,haikou,hangzhou,hefei,huhehaote,jinan,jiuquan,kunming,lanzhou,lasa,liaocheng,liupanshui,nanchang,nanchong,nanning,shanghai,shenyang,shenzhen,shijiazhuang,taiyuan,tianjin,wuhai,wuhan,wulanhaote,wulumuqi,wuxi,xian,xianyang,xining,yanan,yangzhou,yantai,yinchuan,yulin,zhangjiakou,zhengzhou,zibo
-assembled from 53 snapshots. pollen_rows=14926 weather_rows=6731
+assembled from 53 snapshots. pollen_rows=14932 weather_rows=6737
 === build report ===
-report written: web/reports/latest.html 45 KB
+report written: web/reports/latest.html 46 KB
 === export web ===
 web/data.json written, cities=53
 === validate ===
